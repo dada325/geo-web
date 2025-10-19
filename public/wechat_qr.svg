@@ -1,0 +1,60 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="240" height="240" fill="#f8fafc" rx="8"/>
+
+  <!-- QR Code Pattern (Simplified) -->
+  <g transform="translate(20, 20)">
+    <!-- Top-left position marker -->
+    <rect x="0" y="0" width="56" height="56" fill="url(#grad)" rx="4"/>
+    <rect x="8" y="8" width="40" height="40" fill="#f8fafc" rx="2"/>
+    <rect x="16" y="16" width="24" height="24" fill="url(#grad)" rx="2"/>
+
+    <!-- Top-right position marker -->
+    <rect x="144" y="0" width="56" height="56" fill="url(#grad)" rx="4"/>
+    <rect x="152" y="8" width="40" height="40" fill="#f8fafc" rx="2"/>
+    <rect x="160" y="16" width="24" height="24" fill="url(#grad)" rx="2"/>
+
+    <!-- Bottom-left position marker -->
+    <rect x="0" y="144" width="56" height="56" fill="url(#grad)" rx="4"/>
+    <rect x="8" y="152" width="40" height="40" fill="#f8fafc" rx="2"/>
+    <rect x="16" y="160" width="24" height="24" fill="url(#grad)" rx="2"/>
+
+    <!-- Data pattern (decorative blocks) -->
+    <rect x="72" y="0" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="96" y="0" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="120" y="0" width="16" height="16" fill="url(#grad)" rx="2"/>
+
+    <rect x="0" y="72" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="24" y="72" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="168" y="72" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="184" y="72" width="16" height="16" fill="url(#grad)" rx="2"/>
+
+    <rect x="72" y="72" width="56" height="56" fill="url(#grad)" rx="4"/>
+    <rect x="80" y="80" width="40" height="40" fill="#f8fafc" rx="2"/>
+    <rect x="88" y="88" width="24" height="24" fill="url(#grad)" rx="2"/>
+
+    <!-- More decorative blocks -->
+    <rect x="72" y="144" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="96" y="144" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="120" y="144" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="144" y="144" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="168" y="144" width="16" height="16" fill="url(#grad)" rx="2"/>
+
+    <rect x="72" y="168" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="120" y="168" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="144" y="168" width="16" height="16" fill="url(#grad)" rx="2"/>
+    <rect x="184" y="168" width="16" height="16" fill="url(#grad)" rx="2"/>
+  </g>
+
+  <!-- Center text -->
+  <text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">
+    替换为您的微信二维码
+  </text>
+</svg>

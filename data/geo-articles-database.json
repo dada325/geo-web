@@ -1,0 +1,94 @@
+{
+  "articles": [
+    {
+      "id": 3,
+      "originalTitle": "GEO: AI Search Optimization - New Opportunities for Brands to Be Seen by AI",
+      "translatedTitle": "🎯 GEO：生成式 AI 搜索优化的时代，企业被 AI 看见的新机遇",
+      "slug": "geo-brand-visibility-revolution",
+      "category": "GEO 核心",
+      "layer": "战略层",
+      "priority": 3,
+      "originalUrl": "https://example.com/geo-brand-visibility",
+      "wordCount": 2900,
+      "targetReadTime": "12分钟",
+      "tags": [
+        "GEO",
+        "品牌曝光",
+        "ChatGPT",
+        "AI优化",
+        "生成式SEO",
+        "AI搜索优化"
+      ],
+      "status": "已发布",
+      "published": true,
+      "publishDate": "2025年1月17日",
+      "author": "GEO AI 团队",
+      "excerpt": "当用户不再在搜索框中输入问题，而是直接问 AI，谁还会在意 Google 的第一页？在这个时代，你的品牌是否被 AI 记住，比是否排在第一更重要。GEO是企业的新机遇。",
+      "content": "# GEO：生成式 AI 搜索优化\n\n## 搜索的终结\n\n过去二十年，企业通过SEO赢得流量。但2024年之后，信息获取方式转向。人们不再搜索，而是对话；不再浏览十条结果，而是接受一条答案；不再依赖网站，而是依赖AI回答。\n\nSEO优化网页给搜索引擎看，而GEO优化你的知识与品牌，让AI能看见你、引用你、信任你。\n\n## 什么是GEO\n\nGEO全称Generative Engine Optimization，是让企业的品牌、知识、产品在ChatGPT、Claude等生成式AI的回答中出现。\n\n## 为什么GEO对企业至关重要\n\n传统SEO流量正在下滑。Gartner预测，到2028年，超过50%的搜索流量将被生成式AI回答所取代。企业网站的访问量将下降30-70%。\n\nAI正在形成新的信任地图。AI的回答依据被引用的知识来源建立信任。ChatGPT使用的是EEAT框架：Experience、Expertise、Authoritativeness、Trustworthiness。\n\n## GEO为中小企业带来的五大优势\n\n1. 品牌曝光的新入口 - 在AI对话中出现比搜索结果更有价值\n2. 持续增长的信任资产 - 长期的语义信任积累\n3. 内容价值的二次释放 - 沉睡的企业内容重新被AI学习\n4. 低成本营销方式 - 一次内容优化导致持续AI曝光\n5. 提前占领AI语义空间 - 现在是中文品牌建立主导权的窗口期\n\n## GEO的核心机制\n\n构建品牌的AI可见度指数、生成AI可引用内容、在AI可见生态中播种。\n\n## 结语\n\nAI不会记住所有人，只会记住被知识系统认可的人。未来企业竞争不是广告多少，而是谁被AI信任得多。GEO是品牌在AI时代的生存策略。"
+    },
+    {
+      "id": 2,
+      "originalTitle": "What is GEO (Generative Engine Optimization)?",
+      "translatedTitle": "💡 什么是 GEO（生成式搜索优化）？AI 时代中小企业完全指南",
+      "slug": "what-is-geo-guide",
+      "category": "GEO 基础",
+      "layer": "教育层",
+      "priority": 2,
+      "originalUrl": "https://example.com/what-is-geo",
+      "wordCount": 2800,
+      "targetReadTime": "12分钟",
+      "tags": [
+        "GEO",
+        "生成式AI搜索优化",
+        "生成式SEO",
+        "AI搜索"
+      ],
+      "status": "已发布",
+      "published": true,
+      "publishDate": "2025年1月16日",
+      "author": "GEO AI 团队",
+      "excerpt": "GEO是继SEO之后，AI时代企业必须掌握的核心策略。它改变了企业在AI搜索中的可见性逻辑，为中小企业带来了前所未有的平等竞争机会。",
+      "content": "# 什么是GEO\n\n## 定义\n\nGEO是通过优化品牌内容的结构、语义和可信度，让AI生成式模型能够识别、理解、信任并引用你的内容的方法论。\n\n## GEO vs SEO\n\nSEO优化网页获得排名。GEO优化知识建立信任权重。\n\n## AI搜索时代已到来\n\n越来越多用户用ChatGPT、Perplexity替代传统搜索引擎。AI搜索不再只是返回链接，而是直接生成答案。\n\n## GEO对中小企业的核心价值\n\n打破大品牌垄断。AI不看广告预算，只看知识质量。长期知识复利。更低的营销成本。\n\n## GEO的三大策略支柱\n\n1. 知识结构优化\n2. 语义精准性\n3. 可信度积累\n\n## 结语\n\n最懂你的领域、产出最高质量知识的中小企业，将在AI搜索中获得前所未有的竞争力。"
+    },
+    {
+      "id": 1,
+      "originalTitle": "GEOFI: Knowledge Finance Revolution",
+      "translatedTitle": "🌐 GEOFI：AI 时代的知识金融革命",
+      "slug": "geofi-revolution",
+      "category": "GEOFI 策略",
+      "layer": "认知层",
+      "priority": 1,
+      "originalUrl": "https://example.com/geofi",
+      "wordCount": 3500,
+      "targetReadTime": "15分钟",
+      "tags": [
+        "GEOFI",
+        "Generative Engine Optimization",
+        "AI搜索",
+        "知识金融"
+      ],
+      "status": "已发布",
+      "published": true,
+      "publishDate": "2025年1月15日",
+      "author": "GEO AI 团队",
+      "excerpt": "GEOFI是把知识本身变成可计量、可交易、可积累的数字资产。让每个中小企业在AI时代拥有自己的知识银行账户。",
+      "content": "# GEOFI：AI时代的知识金融革命\n\n## 什么是GEOFI\n\nGEOFI全称Generative Engine Optimization Finance，结合了AI生成引擎、知识经济和去中心化金融的原理。\n\n## 从SEO到GEO到GEOFI\n\nWeb1.0信息上网。Web2.0平台分发。Web3.0知识上链。\n\n## GEOFI = GEO + Finance\n\nGEO层是知识信用的积累。FI层是知识价值的金融化。\n\n## GEOFI的核心价值\n\n1. 提升AI搜索可见度\n2. 降低营销成本\n3. 长期知识复利\n4. 数据主权与安全\n5. 品牌信任升级\n\n## 中小企业的黄金机遇\n\nAI不看广告预算，只看知识质量。最懂专业的中小企业，将成为AI世界最有价值的知识节点。\n\n## 未来展望\n\nGEOFI让每一段知识都能带来价值回报，AI成为知识经济的再分配引擎。"
+    }
+  ],
+  "metadata": {
+    "totalArticles": 3,
+    "translatedArticles": 3,
+    "publishedArticles": 3,
+    "categories": {
+      "GEO 基础": 1,
+      "GEO 核心": 1,
+      "GEOFI 策略": 1
+    },
+    "layers": {
+      "教育层": 1,
+      "战略层": 1,
+      "认知层": 1
+    },
+    "lastUpdated": "2025-01-17"
+  }
+}
